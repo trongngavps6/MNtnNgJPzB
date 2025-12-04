@@ -1,0 +1,9 @@
+import random
+
+source = ["apple", "banana", "cherry", "date", "elderberry", "fig", "grape", "honeydew", "kiwi", "lemon"]
+target = []
+
+for i in range(10):
+    target.append(random.choice(source))
+
+print(target)
